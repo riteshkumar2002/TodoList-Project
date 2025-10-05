@@ -1,15 +1,17 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
-
+import AppName from "./components/AppName";
+import ToDoInput from "./components/ToDoInput";
+import ToDoItem from "./components/ToDoItem";
+import "./App.css";
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-    </>
-  )
+    <center className="ToDoAppContainer">
+      <AppName />
+      <ToDoInput />
+      <div className="ToDoItemContainer">
+        <ToDoItem />
+      </div>
+    </center>
+  );
 }
 
-export default App
+export default App;

@@ -1,0 +1,32 @@
+.ToDoAppContainer {
+  margin: 0 auto; /* Top/Bottom: 0, Left/Right: auto */
+  border: 1px solid #ccc;
+  padding: 20px;
+  text-align: center;
+  background-color: yellow;
+  width: 75%;
+}
+
+.AppName {
+  font-size: 52px;
+  font-weight: 700;
+  margin: 13px;
+  margin-bottom: 34px;
+}
+
+.ToDoInput {
+  width: 100%;
+  text-align: left;
+}
+
+.ToDoItemContainer {
+  text-align: left;
+}
+
+.ToDoItemRow {
+  margin: 10px 5px;
+}
+
+.ToDoItemBtn {
+  min-width: 80px;
+}
