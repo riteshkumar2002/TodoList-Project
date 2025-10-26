@@ -1,6 +1,7 @@
+import styles from "./ToDoInput.module.css";
 const ToDoInput = () => {
   return (
-    <div className="ToDoInput">
+    <div className={styles.ToDoInput}>
       <div className="container">
         <div className="row ToDoItemRow">
           <div className="col-sm-6">
